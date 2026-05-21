@@ -1,0 +1,159 @@
+
+.equipo-banner {
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url('justisory.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.equipo-banner h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+.equipo-banner p {
+    font-size: 1.1em;
+    color: #d4af37;
+}
+
+/* Sección abogados */
+.equipo-seccion {
+    padding: 50px 40px;
+    text-align: center;
+    background-color: #f4f6f9;
+}
+
+.equipo-seccion h2 {
+    font-size: 2em;
+    color: #0b1f3a;
+    margin-bottom: 30px;
+}
+
+/* Grid de tarjetas */
+.equipo-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Tarjeta individual */
+.abogado-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.abogado-card:hover {
+    transform: translateY(-5px);
+}
+
+.abogado-foto img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+    border: 3px solid #d4af37;
+}
+
+.abogado-card h3 {
+    color: #0b1f3a;
+    margin-bottom: 5px;
+}
+
+.especialidad {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #0b1f3a;
+    font-size: 0.8em;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.abogado-card p {
+    font-size: 0.88em;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.btn-consulta {
+    text-decoration: none;
+    color: white;
+    background-color: #0b1f3a;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    display: inline-block;
+}
+
+.btn-consulta:hover {
+    background-color: #d4af37;
+    color: #0b1f3a;
+}
+
+/* Sección de valores */
+.valores-seccion {
+    padding: 50px 40px;
+    background-color: #0b1f3a;
+    text-align: center;
+}
+
+.valores-seccion h2 {
+    color: #d4af37;
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+
+.valores-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.valor-item {
+    background-color: rgba(255,255,255,0.07);
+    border: 1px solid rgba(212,175,55,0.3);
+    border-radius: 10px;
+    padding: 25px 20px;
+    width: 220px;
+    color: white;
+}
+
+.valor-icono {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.valor-item h4 {
+    color: #d4af37;
+    margin-bottom: 8px;
+    font-size: 1.1em;
+}
+
+.valor-item p {
+    font-size: 0.88em;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .equipo-banner h1 {
+        font-size: 2em;
+    }
+    .equipo-seccion,
+    .valores-seccion {
+        padding: 30px 20px;
+    }
+}
